@@ -2,8 +2,9 @@ A place for meeting documentation.
 
 # Initial Meeting
 ## Participants
-* Wieland Eckert
-* Leander Tolksdorf
+* Wieland Eckert (Siemens Healthineers)
+* Leander Tolksdorf (FU Berlin)
+* ...
 
 ## Notes
 ### Questions
