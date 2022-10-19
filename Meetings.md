@@ -18,8 +18,16 @@ A place for meeting documentation.
 
 #### Project introduction
 
+Requirements:
+* Y position control
+* Sweep speed controllable on the frontend (cm/s)
+* Grid (x: time, y: amplitude)
+
+
 #### Questions
 * Are there any tech stack requirements, e.g. a specific language?
 * Where does the data come from and where should it be displayed?
 * Which format do messages have? Need complete specification of input data.
 * Does the generator generate randomly or does it have to have user input?
+** Just create data and send it to the main container.
+** Maybe later some parameters and ui could be nice.
