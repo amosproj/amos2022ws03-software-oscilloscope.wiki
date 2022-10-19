@@ -39,3 +39,7 @@ Requirements:
 * Does the generator generate randomly or does it have to have user input?
   * Just create data and send it to the main container.
   * Maybe later some parameters and ui could be nice.
+* Frontend requirements:
+  * Vertical positioning should be implemented
+  * Time sweep adaption via frontend
+  * Continuously overwriting on previous data by timestep (Do not erase complete data on new cycle!)
