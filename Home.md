@@ -3,6 +3,8 @@
 
 ## Members
 ### Product owners
+* Dev Darshan Kasthuri Umashankar
+
 ### Software developers
 * Leander Tolksdorf / Freie Universität Berlin
 * Nicolas Kolbenschlag / FAU Erlangen-Nürnberg
