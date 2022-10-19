@@ -9,6 +9,7 @@
 * Leander Tolksdorf / Freie Universität Berlin
 * Nicolas Kolbenschlag / FAU Erlangen-Nürnberg
 * Marcel Schöckel / FAU Erlangen-Nürnberg
+* Leon Jünemann / TU Berlin
 
 # Customer
 * Wieland Eckert
