@@ -18,3 +18,4 @@ A place for meeting documentation.
 #### Questions
 * Are there any tech stack requirements, e.g. a specific language?
 * Where does the data come from and where should it be displayed?
+* Which format do messages have? Need complete specification of input data.
