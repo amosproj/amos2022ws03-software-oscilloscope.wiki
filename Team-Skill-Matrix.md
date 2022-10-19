@@ -1,0 +1,4 @@
+| Member        | Java | C    | C++  | Python | Javascript | TypeScript | Docker | CICD | GitHub | Automated Testing | CodeQuality | Software Archicture |
+|---------------|:----:|:----:|:----:|:------:|:----------:|:----------:|:------:|:----:|:------:|:-----------------:|:-----------:|:-------------------:|
+| Jan Degen     | Good | Low  | Low  | Good   | Medium     | Low        | Good  | Good | Medium | Good              | Good        | Good                |
+|  template     | set  | set  | set  | set    | set        | set        | set   | set  | set    | set               | set         | set                 |
