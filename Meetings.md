@@ -11,6 +11,7 @@ A place for meeting documentation.
 * Wieland Eckert (Siemens Healthineers)
 * Leander Tolksdorf (FU Berlin)
 * Saber Jelodari (FAU Erlangen)
+* Nicolas Kolbenschlag (FAU Erlangen)
 * ...
 
 ### Notes
