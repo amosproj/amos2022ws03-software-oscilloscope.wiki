@@ -10,6 +10,7 @@ A place for meeting documentation.
 ### Participants
 * Wieland Eckert (Siemens Healthineers)
 * Leander Tolksdorf (FU Berlin)
+* Saber Jelodari (FAU Erlangen)
 * ...
 
 ### Notes
