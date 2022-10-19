@@ -6,7 +6,7 @@ A place for meeting documentation.
 
 # Meeting documentation
 
-## Initial Meeting
+## Initial Meeting (19.10.22)
 ### Participants
 * Wieland Eckert (Siemens Healthineers)
 * Leander Tolksdorf (FU Berlin)
@@ -43,3 +43,13 @@ Requirements:
   * Vertical positioning should be implemented
   * Time sweep adaption via frontend
   * Continuously overwriting on previous data by timestep (Do not erase complete data on new cycle!)
+
+## Team Meeting (19.10.22)
+
+### Participants
+Team + Wieland Eckert
+
+### Notes
+
+* Decided on name: SOSCI. Logo as homework
+* Filled out [Team contract](https://docs.google.com/spreadsheets/d/1LkogNOxEB1PuvZ_dC5O8McdhaW-5qJqzxbA99DIglhw/edit#gid=691985615)
