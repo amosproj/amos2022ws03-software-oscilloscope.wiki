@@ -10,6 +10,7 @@
 * Nicolas Kolbenschlag / FAU Erlangen-Nürnberg
 * Marcel Schöckel / FAU Erlangen-Nürnberg
 * Leon Jünemann / TU Berlin
+* Jan Degen / FAU Erlangen-Nürnberg
 
 # Customer
 * Wieland Eckert
