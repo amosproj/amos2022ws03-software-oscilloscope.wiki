@@ -1,4 +1,5 @@
-# About the team
+# About SOSCI
+
 ## General links
 * Planning document: https://docs.google.com/spreadsheets/d/1LkogNOxEB1PuvZ_dC5O8McdhaW-5qJqzxbA99DIglhw/edit#gid=6
 * 
