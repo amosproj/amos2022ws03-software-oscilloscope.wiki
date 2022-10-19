@@ -26,9 +26,13 @@ Requirements:
 
 #### Questions
 * Are there any tech stack requirements, e.g. a specific language?
-* Where does the data come from and where should it be displayed?
+  * Browser: HTML and WebGL for the drawing
+* Should main container and frontend be one docker container?
+  * Start with what's easier. In the beginning one container is enough.
+* Requirements ragarding CI/CD?
+  * No special requirements besides the AMOS requirements
 * Which format do messages have? Need complete specification of input data.
-  * There is no specification.
+  * There is no specification (but maybe some os specification)
 * Does the generator generate randomly or does it have to have user input?
   * Just create data and send it to the main container.
   * Maybe later some parameters and ui could be nice.
