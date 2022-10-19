@@ -22,6 +22,7 @@ Requirements:
 * Y position control
 * Sweep speed controllable on the frontend (cm/s)
 * Grid (x: time, y: amplitude)
+* ...
 
 
 #### Questions
