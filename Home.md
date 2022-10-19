@@ -14,6 +14,7 @@
 * Marcel Schöckel / FAU Erlangen-Nürnberg
 * Leon Jünemann / TU Berlin
 * Jan Degen / FAU Erlangen-Nürnberg
+* Philipp Kramer / FAU Erlangen-Nürnberg
 
 # Customer
 * Wieland Eckert
