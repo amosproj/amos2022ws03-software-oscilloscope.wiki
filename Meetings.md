@@ -12,6 +12,7 @@ A place for meeting documentation.
 * Leander Tolksdorf (FU Berlin)
 * Saber Jelodari (FAU Erlangen)
 * Nicolas Kolbenschlag (FAU Erlangen)
+* Marcel Schöckel (FAU Erlangen)
 * ...
 
 ### Notes
@@ -19,7 +20,8 @@ A place for meeting documentation.
 #### Project introduction
 
 Requirements:
-* Y position control
+* 10 Channels input
+* Independent Y position control
 * Sweep speed controllable on the frontend (cm/s)
 * Grid (x: time, y: amplitude)
 * ...
