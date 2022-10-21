@@ -74,16 +74,3 @@ Team + Wieland Eckert
 * What does "Trigger on which channel, trigger levels, hysteresis" (from the project pdf) mean?
 
 ### Notes
-
-* Decided on name: SOSCI. Logo as homework
-* Filled out [Team contract](https://docs.google.com/spreadsheets/d/1LkogNOxEB1PuvZ_dC5O8McdhaW-5qJqzxbA99DIglhw/edit#gid=691985615)
-* Decision about rotating team meeting moderator postponed due to required input friom Mr. Riehle
-* Team members should proactivly engage in issue assignments.
-  The skill matrix will be used for identifiying issue assignments, but the team agreed that everybody can take up an issue on interest
-* Standup mails will be sent flexibel and individually
-* The team agreed on notifiying the each other in case of issues of any kind
-* Scope of sprint:
-  * Team Contract
-  * Team Logo
-  * GitHub projects (Feature & Impediment) boards
-  * Team T-Shirt
