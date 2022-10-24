@@ -69,7 +69,12 @@ Team + Wieland Eckert
 Discussion of tech stack.
 
 ### Participants
-SD's
+
+* Jens Wächtler
+* Leander Tolksdorf
+* Leon Jünemann
+* Nicolas Kolbenschlag
+* Philipp Kramer
 
 ### Notes
 
