@@ -73,7 +73,7 @@ SD's
 
 ### Notes
 
-Tech stack idea:
+We discussed some ideas for starting the project with:
 
 * Generator
   * Rust
@@ -82,7 +82,7 @@ Tech stack idea:
   * (any framework?)
   * If the entry hurdle is too high, maybe switch to Java
 * Frontend
-  * JS + WebGL
+  * JS + WebGL (framework)
   * Cypress for end-to-end tests
   * Maybe encapsulated by a high-level framework (React, Vue, Swelte)
   * Maybe compiled to WASM for performance
