@@ -102,8 +102,10 @@ Teams:
 * Frontend
   * Leander Tolksdorf
   * Philipp Kramer
+  * Marcel Schöckel
 * Docker
   * Leander Tolksdorf
+  * Marcel Schöckel
 
 ### Next steps
 
