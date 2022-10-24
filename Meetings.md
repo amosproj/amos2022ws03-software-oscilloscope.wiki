@@ -64,6 +64,16 @@ Team + Wieland Eckert
   * GitHub projects (Feature & Impediment) boards
   * Team T-Shirt
 
+## Dev Meeting (24.10.22)
+
+Discussion of tech stack.
+
+### Participants
+SD's
+
+### Notes
+
+
 ## Team Meeting (26.10.22)
 
 ### Participants
