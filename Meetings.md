@@ -78,7 +78,7 @@ Discussion of tech stack.
 
 ### Notes
 
-We discussed some ideas for starting the project with:
+We discussed a tech stack which in our opinion suits the requirements:
 
 * Generator
   * Rust
