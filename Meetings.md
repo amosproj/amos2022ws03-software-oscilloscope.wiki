@@ -105,6 +105,13 @@ Teams:
 * Docker
   * Leander Tolksdorf
 
+### Next steps
+
+* Create a basic docker setup
+* Create hello world generator
+* Create hello world frontend
+
+
 ## Team Meeting (26.10.22)
 
 ### Participants
