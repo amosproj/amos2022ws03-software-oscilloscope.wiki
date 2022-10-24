@@ -73,6 +73,32 @@ SD's
 
 ### Notes
 
+Tech stack idea:
+
+* Generator
+  * Rust
+    * High Performance
+    * Good testability
+  * (any framework?)
+  * If the entry hurdle is too high, maybe switch to Java
+* Frontend
+  * JS + WebGL
+  * Cypress for end-to-end tests
+  * Maybe encapsulated by a high-level framework (React, Vue, Swelte)
+  * Maybe compiled to WASM for performance
+* Docker
+
+Teams:
+
+* Generator
+  * Jens Wächtler
+  * Nicolas Kolbenschlag
+  * Leon Jünemann
+* Frontend
+  * Leander Tolksdorf
+  * Philipp Kramer
+* Docker
+  * Leander Tolksdorf
 
 ## Team Meeting (26.10.22)
 
