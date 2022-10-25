@@ -97,7 +97,7 @@ Team + Wieland Eckert
 * Saber Jelodari (FAU Erlangen)
 * Nicolas Kolbenschlag (FAU Erlangen)
 * Marcel Schöckel (FAU Erlangen)
-* ...
+* Dev Darshan Kasthuri Umashankar (FAU)
 
 ### Notes
 
