@@ -10,12 +10,38 @@ A place for meeting documentation.
 
 ### Participants
 Team + Wieland Eckert
+### Team members joined the meeting
+  * Robert Balink (SM)
+  * Dev Darshan Kasthuri Umashankar (PO)
+  * Saber Jelodari (PO)
+  * Jens Wächtler (SD)
+  * Leander Tolksdorf (SD)
+  * Leon Jünemann (SD)
+  * Nicolas Kolbenschlag (SD)
+  * Ingrid Münch (SD)
+  * Marcel Schöckel (SD)
+
 
 ### Questions
 
 * What does "Trigger on which channel, trigger levels, hysteresis" (from the project pdf) mean?
 
 ### Notes
+
+* Discussion of release manager responsibility. 
+* Finalizing T-shirt design.
+* Sharing ideas and opinions on “STARFISH RATIO”, to make our team more efficient.
+
+Updating the user story for the “Hello world” generator
+Poker planning for the issue, done by all the developers in the meeting est. size 5
+The issue is assigned to Leon and Nicolas, and Jens is the tester
+ 
+Next ticket issue: docker setup
+	Poker planning for the issue, done by all the developers in the meeting est. size 5
+	The issue is assigned to marcel and leander and Jan, and Jens is the tester
+Next ticket issue: creat a helloworld page for front end genearetor
+Poker planning for the issue, done by all the developers in the meeting est. size 5
+
 
 
 ## Dev Meeting (24.10.22)
