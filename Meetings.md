@@ -37,23 +37,17 @@ Team + Wieland Eckert
 
 #### Updating the user stories:
 
-*Create “Hello world” generator
-**Poker planning for the issue, done by all the developers in the meeting.
- ***The issue is assigned to Leon and Nicolas, and Jens is the tester
+* [Create “Hello world” generator:](https://github.com/dev3225/AMOS_shared_-featureboard/issues/8)
+* * Poker planning for the issue, done by all the developers in the meeting.
+* * The issue is assigned to Leon and Nicolas, and Jens is the tester
 
- **** More info: https://github.com/dev3225/AMOS_shared_-featureboard/issues/8
- 
-*Docker setup:
- ***Poker planning for the issue, done by all the developers in the meeting.
- ***The issue is assigned to Marcel and Leander and Jan, and Jens is the tester.
+* [Docker setup:](https://github.com/dev3225/AMOS_shared_-featureboard/issues/6)
+* * Poker planning for the issue, done by all the developers in the meeting.
+* * The issue is assigned to Marcel and Leander and Jan, and Jens is the tester.
 
- **** More info:https://github.com/dev3225/AMOS_shared_-featureboard/issues/6
-
-*Create a "Hello World" page for front end generator:
- ***Poker planning for the issue, done by all the developers in the meeting.
- *** The issue is assigned to Ingrid and Philipp and Jens.
-
- **** More info: https://github.com/dev3225/AMOS_shared_-featureboard/issues/7
+* [Create a "Hello World" page for front end generator:](https://github.com/dev3225/AMOS_shared_-featureboard/issues/7)
+* * Poker planning for the issue, done by all the developers in the meeting.
+* * The issue is assigned to Ingrid and Philipp and Jens.
 
 
 ## Dev Meeting (24.10.22)
