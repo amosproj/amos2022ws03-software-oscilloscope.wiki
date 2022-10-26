@@ -25,6 +25,9 @@ Team + Wieland Eckert
 ### Questions
 
 * What does "Trigger on which channel, trigger levels, hysteresis" (from the project pdf) mean?
+* Who is the release manager? 
+* Do we have just two components or three? With respect to the generator.
+* Clarification about the generator?
 
 ### Notes
 
@@ -32,16 +35,24 @@ Team + Wieland Eckert
 * Finalizing T-shirt design.
 * Sharing ideas and opinions on “STARFISH RATIO”, to make our team more efficient.
 
-Updating the user story for the “Hello world” generator
-Poker planning for the issue, done by all the developers in the meeting est. size 5
-The issue is assigned to Leon and Nicolas, and Jens is the tester
- 
-Next ticket issue: docker setup
-	Poker planning for the issue, done by all the developers in the meeting est. size 5
-	The issue is assigned to marcel and leander and Jan, and Jens is the tester
-Next ticket issue: creat a helloworld page for front end genearetor
-Poker planning for the issue, done by all the developers in the meeting est. size 5
+*Updating the user stories:
+ *Create “Hello world” generator
+ ***Poker planning for the issue, done by all the developers in the meeting est. size 5
+ ***The issue is assigned to Leon and Nicolas, and Jens is the tester
 
+ **** More info: https://github.com/dev3225/AMOS_shared_-featureboard/issues/8
+ 
+*Docker setup:
+ ***Poker planning for the issue, done by all the developers in the meeting est. size 5
+ ***The issue is assigned to Marcel and Leander and Jan, and Jens is the tester.
+
+ **** More info:https://github.com/dev3225/AMOS_shared_-featureboard/issues/6
+
+*Create a "Hello World" page for front end generator:
+ ***Poker planning for the issue, done by all the developers in the meeting est. size 5
+ *** The issue is assigned to Ingrid and Philipp and Jens.
+
+ **** More info: https://github.com/dev3225/AMOS_shared_-featureboard/issues/7
 
 
 ## Dev Meeting (24.10.22)
