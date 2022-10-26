@@ -35,21 +35,21 @@ Team + Wieland Eckert
 * Finalizing T-shirt design.
 * Sharing ideas and opinions on “STARFISH RATIO”, to make our team more efficient.
 
-*Updating the user stories:
+#### Updating the user stories:
  *Create “Hello world” generator
- ***Poker planning for the issue, done by all the developers in the meeting est. size 5
+ ***Poker planning for the issue, done by all the developers in the meeting.
  ***The issue is assigned to Leon and Nicolas, and Jens is the tester
 
  **** More info: https://github.com/dev3225/AMOS_shared_-featureboard/issues/8
  
 *Docker setup:
- ***Poker planning for the issue, done by all the developers in the meeting est. size 5
+ ***Poker planning for the issue, done by all the developers in the meeting.
  ***The issue is assigned to Marcel and Leander and Jan, and Jens is the tester.
 
  **** More info:https://github.com/dev3225/AMOS_shared_-featureboard/issues/6
 
 *Create a "Hello World" page for front end generator:
- ***Poker planning for the issue, done by all the developers in the meeting est. size 5
+ ***Poker planning for the issue, done by all the developers in the meeting.
  *** The issue is assigned to Ingrid and Philipp and Jens.
 
  **** More info: https://github.com/dev3225/AMOS_shared_-featureboard/issues/7
