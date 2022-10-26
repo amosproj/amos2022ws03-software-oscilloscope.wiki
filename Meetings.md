@@ -36,8 +36,9 @@ Team + Wieland Eckert
 * Sharing ideas and opinions on “STARFISH RATIO”, to make our team more efficient.
 
 #### Updating the user stories:
- *Create “Hello world” generator
- ***Poker planning for the issue, done by all the developers in the meeting.
+
+*Create “Hello world” generator
+**Poker planning for the issue, done by all the developers in the meeting.
  ***The issue is assigned to Leon and Nicolas, and Jens is the tester
 
  **** More info: https://github.com/dev3225/AMOS_shared_-featureboard/issues/8
