@@ -6,6 +6,56 @@ A place for meeting documentation.
 
 # Meeting documentation
 
+## Team Meeting (02.11.22)
+
+### Participants
+Team + Wieland Eckert + Julia Krause + Giovanna Luisi
+### Team members joined the meeting
+  * Robert Balink (SM)
+  * Dev Darshan Kasthuri Umashankar (PO)
+  * Saber Jelodari (PO)
+  * Jens Wächtler (SD)
+  * Leander Tolksdorf (SD)
+  * Leon Jünemann (SD)
+  * Nicolas Kolbenschlag (SD)
+  * Ingrid Münch (SD)
+  * Marcel Schöckel (SD)
+  * Philipp Kramer (SD)
+
+
+### Questions
+
+* Three dockers compile files, which build in local docker file. Do we have one compose for each separately?
+* What is the ultimate goal? To be sure nothing is been forgotten.
+
+
+### Notes
+
+* Checking the criteria for sprint 1.
+* Checking the actual size of the issues with respect to the estimated size. 
+* Candidate tag should be created before the release tag can be created during the meeting.
+* Create events in Discord to make the team more productive.
+* Create channel for brain storming.
+* Create pull request before feature board is done.
+
+
+#### Updating the user stories:
+
+* [Create Home page - Basic:](https://github.com/amosproj/amos2022ws03-software-oscilloscope/issues/23)
+* * The issue is assigned to Leander.
+
+* [Create On/off button:](https://github.com/amosproj/amos2022ws03-software-oscilloscope/issues/26)
+* * The issue is assigned to Nicolas.
+
+* [Receive Signal:](https://github.com/amosproj/amos2022ws03-software-oscilloscope/issues/24)
+* * The issue is assigned to Jan and Philipp.
+
+* [Display cartesian plot:](https://github.com/amosproj/amos2022ws03-software-oscilloscope/issues/30)
+* * The issue is assigned to Jens.
+
+* [Create UI for Zoom feature:](https://github.com/amosproj/amos2022ws03-software-oscilloscope/issues/32)
+* * The issue is assigned to Ingrid.
+
 ## Team Meeting (26.10.22)
 
 ### Participants
