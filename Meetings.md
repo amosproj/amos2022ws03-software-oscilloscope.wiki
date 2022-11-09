@@ -6,6 +6,28 @@ A place for meeting documentation.
 
 # Meeting documentation
 
+## Team Meeting (09.11.22)
+
+### Participants
+Team + Mr. Wieland Eckert 
+### Team members joined the meeting
+  * Robert Balink (SM)
+  * Dev Darshan Kasthuri Umashankar (PO)
+  * Saber Jelodari (PO)
+  * Jens Wächtler (SD)
+  * Leander Tolksdorf (SD)
+  * Leon Jünemann (SD)
+  * Nicolas Kolbenschlag (SD)
+  * Ingrid Münch (SD)
+  * Marcel Schöckel (SD)
+  * Philipp Kramer (SD)
+
+### Meeting minutes
+* Sprint 3 release was successful with few adjustments.
+* Use of 3 components for product accepted.
+* User stories were discussed and appropriate changes were made.
+
+
 ## Team Meeting (02.11.22)
 
 ### Participants
