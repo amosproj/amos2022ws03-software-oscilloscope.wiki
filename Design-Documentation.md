@@ -5,6 +5,8 @@ Three components:
 3. Frontend: UI that displays and manipulates the signal
 
 # Architecture
+![Software Architecture](https://user-images.githubusercontent.com/81998094/204768062-467d511c-2fe8-4082-8da0-f2b80f032f89.png)
+
 ## Docker
 The application is composed of three docker containers representing the three components.
 
