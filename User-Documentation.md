@@ -1,5 +1,3 @@
-## # User Documentation
-
 * After building, the web application is reachable under: http://localhost:5000/
 
 * On this screen, there can be displayed different wave forms from the oscilloscope
