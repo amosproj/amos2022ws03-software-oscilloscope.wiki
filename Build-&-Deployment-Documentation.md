@@ -20,12 +20,12 @@ Officially provided images are managed via CICD.
 Related Github Actions workflows:
 | Workflow                       | Description                                                                                                                        |
 |--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| build-generator-automation.yml | Builds the generator image using docker/build-push-action@v3 Does not push the image to DockerHub Used for compile & build testing |
-| build-backend-automation.yml   | Builds the backend image using docker/build-push-action@v3 Does not push the image to DockerHub Used for compile & build testing   |
-| build-frontend-automation.yml  | Builds the frontend image using docker/build-push-action@v3 Does not push the image to DockerHub Used for compile & build testing  |
-| push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 Pushes the image to DockerHub                                |
-| push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 Pushes the image to DockerHub                                  |
-| push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 Pushes the image to DockerHub                                 |
+| build-generator-automation.yml | Builds the generator image using docker/build-push-action@v3 <br /> Does not push the image to DockerHub <br />Used for compile & build testing |
+| build-backend-automation.yml   | Builds the backend image using docker/build-push-action@v3 <br />Does not push the image to DockerHub <br />Used for compile & build testing   |
+| build-frontend-automation.yml  | Builds the frontend image using docker/build-push-action@v3 <br />Does not push the image to DockerHub <br />Used for compile & build testing  |
+| push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 <br />Pushes the image to DockerHub                                |
+| push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub                                  |
+| push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub                                 |
 
 ### DockerHub Repositories
 The DockerHub user is owned by the development team.
