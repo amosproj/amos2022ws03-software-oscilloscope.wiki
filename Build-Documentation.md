@@ -1,9 +1,9 @@
-# Prerequisites
-* Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
-* docker-compose installed ([Tutorial](https://docs.docker.com/compose/install/))
 # Build
 All components of the application are build using Docker.
 ## Local Build
+### Prerequisites
+* Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
+* docker-compose installed ([Tutorial](https://docs.docker.com/compose/install/))
 1. Enter the Apps directory: `cd Apps/`
 2. Build & run all images: `docker-compose build`
 3. Run detached the container: `docker-compose up -d`
@@ -21,11 +21,16 @@ Officially provided images are managed via CICD
 
 # Deployment
 ## Local Deployment
-
+### Prerequisites
+* Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
+* docker-compose installed ([Tutorial](https://docs.docker.com/compose/install/))
+### Deployment Tasks
 1. Enter the Apps directory: `cd Apps/`
 2. Run all containers: `docker-compose up`
 3. Run detached the container: `docker-compose up -d`
 4. Rebuild specific container: `docker-compose up -d --build <generator/backend/frontend>`
+
+The frontend should be available in the browser of your choice at http://localhost:5000
 
 ## Web Deployment
 Deployments to web environments are managed via CICD
