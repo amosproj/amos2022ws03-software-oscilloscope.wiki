@@ -81,3 +81,6 @@ Related Github Actions workflows:
 | push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 <br />Pushes the image to DockerHub   <br /> Triggers the webhook linked to Degen Hosting environment                             |
 | push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub <br /> Triggers the webhook linked to Degen Hosting environment                                  |
 | push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub  <br /> Triggers the webhook linked to Degen Hosting environment                                |
+
+# CICD Components
+![CICD Architecture](https://user-images.githubusercontent.com/81998094/204770708-0e75bece-76c9-4191-9b9a-308bc633b5a2.png)
