@@ -31,8 +31,6 @@ The frontend consists of types of components
 1. The cartesian plot that displays the most recently received samples as a continuous signal plot
 2. UI elements that manipulate the representation of the samples
 
-The signal is plotted using [webgl-plot](https://github.com/danchitnis/webgl-plot) which uses WebGL for fast GPU rendering.
-
 # Code
 ## Generator
 The generator is written in rust. To create signals we use [dasp::Signal](https://docs.rs/dasp/latest/dasp/trait.Signal.html) crate.
@@ -49,6 +47,8 @@ As we use a Node.js server the backend is written in Javascript.
 
 ## Frontend
 The frontend is written in Javascript and uses Vite to build the UI components.
+
+The signal is plotted using [webgl-plot](https://github.com/danchitnis/webgl-plot) which uses WebGL for fast GPU rendering.
 
 For testing we use Cypress.
 
