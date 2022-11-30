@@ -65,3 +65,11 @@ Deployments to web environments are managed via CICD
 - [Develop - Nightly Builds](https://amos-sosci.die-degens.eu/dev/ui)
 - [Integration - Latest Release Canidate](https://amos-sosci.die-degens.eu/int/ui)
 - [Production - Latest Release](https://amos-sosci.die-degens.eu/prod/ui)
+
+### CICD Steps
+Related Github Actions workflows:
+| Workflow                       | Description                                                                                                                        |
+|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 <br />Pushes the image to DockerHub   <br /> Triggers the webhook linked to Degen Hosting environment                             |
+| push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub <br /> Triggers the webhook linked to Degen Hosting environment                                  |
+| push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub  <br /> Triggers the webhook linked to Degen Hosting environment                                |
