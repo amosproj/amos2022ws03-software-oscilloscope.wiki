@@ -20,6 +20,13 @@ The DockerHub user is owned by the development team.
  - [Generator](https://hub.docker.com/repository/docker/sosci/generator)
  - [Backend](https://hub.docker.com/repository/docker/sosci/backend)
  - [Frontend](https://hub.docker.com/repository/docker/sosci/frontend)
+#### Image tags
+| Image Tag                   | Description                                                                                              |
+|-----------------------------|----------------------------------------------------------------------------------------------------------|
+| nightly                     | Used for develop deployments.  Continuously updated. Not stable.                                         |
+| sprint-XX-release-candidate | Used for integration deployments. New tag for each sprint (example: sprint-01-release-candidate) Stable. |
+| sprint-XX--release          | Used for production deployments. New tag for each sprint. (example: sprint-01-release) Stable            |
+| latest                      | Not used Latest stable release Stable                                                                    |
 
 # Deployment
 ## Local Deployment
