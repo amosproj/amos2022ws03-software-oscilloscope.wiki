@@ -36,11 +36,11 @@ The signal is plotted using [webgl-plot](https://github.com/danchitnis/webgl-plo
 # Code
 ## Generator
 The generator is written in rust. To create signals we use [dasp::Signal](https://docs.rs/dasp/latest/dasp/trait.Signal.html) crate.
-To achieve a precise outgoing package/s rate up to 10_000 we use [tokio](https://docs.rs/tokio/latest/tokio/)to measure the time between packages send out.
+To achieve a precise outgoing package/s rate up to 10_000 we use [tokio](https://docs.rs/tokio/latest/tokio/) to measure the time between packages sent out.
 
 For testing, we have unit tests that can be run with `cargo test`.
 
-We follow this coding guidline: https://github.com/rust-lang/fmt-rfcs.
+We follow this coding guideline: https://github.com/rust-lang/fmt-rfcs.
 
 The guideline can be automatically enforced by running `cargo fmt`.
 
