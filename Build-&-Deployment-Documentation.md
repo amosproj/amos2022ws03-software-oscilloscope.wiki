@@ -36,10 +36,10 @@ The DockerHub user is owned by the development team.
 #### Image tags
 | Image Tag                   | Description                                                                                              |
 |-----------------------------|----------------------------------------------------------------------------------------------------------|
-| nightly                     | Used for develop deployments.  Continuously updated. Not stable.                                         |
-| sprint-XX-release-candidate | Used for integration deployments. New tag for each sprint (example: sprint-01-release-candidate) Stable. |
-| sprint-XX--release          | Used for production deployments. New tag for each sprint. (example: sprint-01-release) Stable            |
-| latest                      | Not used Latest stable release Stable                                                                    |
+| nightly                     | Used for develop deployments.  <br />Continuously updated. <br />Not stable.                                         |
+| sprint-XX-release-candidate | Used for integration deployments. <br />New tag for each sprint (example: sprint-01-release-candidate) <br />Stable. |
+| sprint-XX--release          | Used for production deployments. <br />New tag for each sprint. (example: sprint-01-release) <br />Stable            |
+| latest                      | Not used <br />Latest stable release <br />Stable                                                                    |
 
 # Deployment
 ## Local Deployment
