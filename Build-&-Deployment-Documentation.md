@@ -16,6 +16,16 @@ Officially provided images are managed via CICD.
 * Closed pull requests to dev branch update the nightly tag
 * Closed pull requests to int branch create a new sprint-XX-release-candidate image tag
 * Closed pull requests to main branch create a new sprint-XX-release image tag and update the latest tag
+### CICD Steps
+Related Github Actions workflows:
+| Workflow                       | Description                                                                                                                        |
+|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| build-generator-automation.yml | Builds the generator image using docker/build-push-action@v3 Does not push the image to DockerHub Used for compile & build testing |
+| build-backend-automation.yml   | Builds the backend image using docker/build-push-action@v3 Does not push the image to DockerHub Used for compile & build testing   |
+| build-frontend-automation.yml  | Builds the frontend image using docker/build-push-action@v3 Does not push the image to DockerHub Used for compile & build testing  |
+| push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 Pushes the image to DockerHub                                |
+| push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 Pushes the image to DockerHub                                  |
+| push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 Pushes the image to DockerHub                                 |
 
 ### DockerHub Repositories
 The DockerHub user is owned by the development team.
