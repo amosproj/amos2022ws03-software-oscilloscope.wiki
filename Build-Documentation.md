@@ -4,6 +4,7 @@ All components of the application are build using Docker.
 ### Prerequisites
 * Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
 * docker-compose installed ([Tutorial](https://docs.docker.com/compose/install/))
+### Build Tasks
 1. Enter the Apps directory: `cd Apps/`
 2. Build & run all images: `docker-compose build`
 3. Run detached the container: `docker-compose up -d`
