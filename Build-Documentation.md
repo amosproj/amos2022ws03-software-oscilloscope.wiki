@@ -10,12 +10,13 @@ All components of the application are build using Docker.
 3. Run detached the container: `docker-compose up -d`
 4. Rebuild specific container: `docker-compose up -d --build <generator/backend/frontend>`
 ## Web Build
-Officially provided images are managed via CICD
+Officially provided images are managed via CICD.
 * Closed pull requests to dev branch update the nightly tag
 * Closed pull requests to int branch create a new sprint-XX-release-candidate image tag
 * Closed pull requests to main branch create a new sprint-XX-release image tag and update the latest tag
 
 ### DockerHub Repositories
+The DockerHub user is owned by the development team.
  - [Generator](https://hub.docker.com/repository/docker/sosci/generator)
  - [Backend](https://hub.docker.com/repository/docker/sosci/backend)
  - [Frontend](https://hub.docker.com/repository/docker/sosci/frontend)
