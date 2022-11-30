@@ -1,0 +1,39 @@
+# Prerequisites
+* Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
+* docker-compose installed ([Tutorial](https://docs.docker.com/compose/install/))
+# Build
+All components of the application are build using Docker.
+## Local Build
+1. Enter the Apps directory: `cd Apps/`
+2. Build & run all images: `docker-compose build`
+3. Run detached the container: `docker-compose up -d`
+4. Rebuild specific container: `docker-compose up -d --build <generator/backend/frontend>`
+## Web Build
+Officially provided images are managed via CICD
+* Closed pull requests to dev branch update the nightly tag
+* Closed pull requests to int branch create a new sprint-XX-release-candidate image tag
+* Closed pull requests to main branch create a new sprint-XX-release image tag and update the latest tag
+
+### DockerHub Repositories
+ - [Generator](https://hub.docker.com/repository/docker/sosci/generator)
+ - [Backend](https://hub.docker.com/repository/docker/sosci/backend)
+ - [Frontend](https://hub.docker.com/repository/docker/sosci/frontend)
+
+# Deployment
+## Local Deployment
+
+1. Enter the Apps directory: `cd Apps/`
+2. Run all containers: `docker-compose up`
+3. Run detached the container: `docker-compose up -d`
+4. Rebuild specific container: `docker-compose up -d --build <generator/backend/frontend>`
+
+## Web Deployment
+Deployments to web environments are managed via CICD
+* Closed pull requests to dev branch update the develop environment
+* Closed pull requests to int branch update the integration environment
+* Closed pull requests to main branch updatethe production environment
+
+### Environments
+- [Develop - Nightly Builds](https://amos-sosci.die-degens.eu/dev/ui)
+- [Integration - Latest Release Canidate](https://amos-sosci.die-degens.eu/int/ui)
+- [Production - Latest Release](https://amos-sosci.die-degens.eu/prod/ui)
