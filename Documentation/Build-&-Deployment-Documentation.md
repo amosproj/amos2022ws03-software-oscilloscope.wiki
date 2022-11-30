@@ -64,9 +64,7 @@ Deployments to web environments are managed via CICD
 ***
 
 The deployment itself is hosted using Portainer and creates a Docker stack based on the `Deployments/web_deployment/<environment>/docker-compose.yml`
-
-The stacked is linked to the repository and provides a webhook which will trigger a redeployment of the stack.
-
+This stack is linked to the repository and provides a webhook which will trigger a redeployment of the stack.
 The application is served via Traefik Container reverse proxy which is configured using labels on the Docker containers.
 
 ### Environments
