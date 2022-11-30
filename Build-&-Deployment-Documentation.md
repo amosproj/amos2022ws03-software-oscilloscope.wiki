@@ -4,11 +4,13 @@ All components of the application are build using Docker.
 ### Prerequisites
 * Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
 * docker-compose installed ([Tutorial](https://docs.docker.com/compose/install/))
+
 ### Build Tasks
 1. Enter the Apps directory: `cd Apps/`
 2. Build & run all images: `docker-compose build`
 3. Run detached the container: `docker-compose up -d`
 4. Rebuild specific container: `docker-compose up -d --build <generator/backend/frontend>`
+
 ## Web Build
 Officially provided images are managed via CICD.
 * Closed pull requests to dev branch update the nightly tag
@@ -20,6 +22,7 @@ The DockerHub user is owned by the development team.
  - [Generator](https://hub.docker.com/repository/docker/sosci/generator)
  - [Backend](https://hub.docker.com/repository/docker/sosci/backend)
  - [Frontend](https://hub.docker.com/repository/docker/sosci/frontend)
+
 #### Image tags
 | Image Tag                   | Description                                                                                              |
 |-----------------------------|----------------------------------------------------------------------------------------------------------|
@@ -33,6 +36,7 @@ The DockerHub user is owned by the development team.
 ### Prerequisites
 * Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
 * docker-compose installed ([Tutorial](https://docs.docker.com/compose/install/))
+
 ### Deployment Tasks
 1. Enter the Apps directory: `cd Apps/`
 2. Run all containers: `docker-compose up`
