@@ -17,7 +17,7 @@
 - add generated release notes as comment
 - merge and close PR
 
-## Create Release
+# Create Release
 - if the release candidate was accepted, create a new PR this time from int to main
 - name: sprint-0x-release
 - label: release
