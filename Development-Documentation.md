@@ -25,7 +25,7 @@ The Time-Sweep is calculated in Waves#updateBuffer:
 * Assumption: MIN_SWEEP is in [0,1] and MAX_SWEEP is >= 1
 * $timeSweep[channelIndex] is bind to the i-th sliders which gives a value from 0 to 10
 * Divided by 5 and subtracted 1 gives -1 to +1
-* For Sweep speed faster then default (slider moved to right), we want to factor for multiplying DEFAULT_STEP_SIZE (=1) with to be in range [1, MAX_SWEEP]. For this, compute sweep (range [0,+1]) times MAX_SWEEP-1. This gives us a value in range [0,MAX_SWEEP-1]. Then we make +1.0
-* If sweep is < 0 (slider moved to left) this works analogue: we nedd the factor to bin in range [MIN_SWEEP,1] and as sweep < 0, we need to be careful with the sign
+* For Sweep speed faster then default (slider moved to right), we want to factor for multiplying DEFAULT_STEP_SIZE (=1) with to be in range [1, MAX_SWEEP]. For this, we compute sweep (range [0,+1]) times MAX_SWEEP-1. This gives us a value in range [0,MAX_SWEEP-1]. Then we make +1.0
+* If sweep is < 0 (slider moved to left) this works analogue: we need the factor to be in range [MIN_SWEEP,1] and as sweep < 0, we need to be careful with the sign
 
 (Still not sure if this is correct.)
