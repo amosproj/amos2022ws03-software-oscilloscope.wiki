@@ -34,8 +34,12 @@ This document **does not** cover information about developer guidelines, CICD de
 |Testing|Cypress|11.0.1|GPLv2|
 |Interfaces|axios|1.2.1|MIT License|
 |Interfaces|express-openapi|3.2.0|MIT License|
-|Intefaces|ws|8.11.0|MIT License|
+|Interfaces|ws|8.11.0|MIT License|
 |SAST|Sonarqube|9.2.4 (build 50792)|LGPL v3|
+|Backend Testing|sinon|15.0.1|BSD License|
+|Backend Testing|chai|4.3.7|MIT License|
+|Backend Testing|connect|3.2|MIT License|
+|Backend Testing|Jest|29.4.1|MIT License|
 
 # 2. Requirements
 There is a set of requirments formulated by the client and initiator of the project idea.
