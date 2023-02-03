@@ -1,22 +1,26 @@
 # 1. Introduction
-This document contains information about the software architecture of the SOSCI application. It contains details about design decisions, implementation structure and details as well as information about hosted environments.
+This document contains information about the software architecture of the SOSCI application. It contains details about design decisions, implementation structure and details as well as information about hosted environments as well as dependencies.
 
 References as well as the bill of matierals can be also found here.
 
 ## 1.1 Scope
-This document applies to the software project SOSCI and the default configuration.
+This document applies to the software project SOSCI and the default configuration. 
+
+This document **does not** cover information about developer guidelines, CICD details or future changes.
 
 ## 1.2 Definitions, Abbreviations
 |Abbreviation|Definition|
 |------------|----------|
 |SOSCI|Project name, Software Oscilloscope|
 |GUI| Graphical User Interface|
+|CICD|Continuous Integration Continuous Deployment|
 
 ## 1.3 References
 |Reference|Description|
 |------------|----------|
-|User Documentation |---|
-|Build Documentation | ---|
+|Design / Architecture Documentation </br> *This document*| Contains information about design & architecture details about SOSCI and it's components|
+|[User Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/User-Documentation) |Contains information about how to use SOSCI|
+|[Build Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Build-&-Deployment-Documentation) | Contains information about how to locally build SOSCI and the CICD environment|
 
 ## 1.4 Bill of materials
 |Context|Name|Version|License|
