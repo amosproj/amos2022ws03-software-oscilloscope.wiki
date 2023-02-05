@@ -1,3 +1,7 @@
+# About
+* [Home](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki)
+* [Team Skill Matrix](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Team-Skill-Matrix)
+* [Link Summary](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Link-Summary)
 # Documentation
 * [User Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/User-Documentation)
 * [Design Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Design-Documentation)
