@@ -24,7 +24,7 @@ Here you can find a short description for all environment variables which are se
 
 **Frontend:**
 
-The frontend mainly manages the configuration ion .env files. There are 5 configuration files for different scenarios. Keep in mind that secrets like the API_KEY should not be inside the source code. SOSCI's web environments use the GitHub Action Secrets to pass that information securly to the docker containers.
+The frontend mainly manages the configuration ion .env files. There are 5 configuration files for different scenarios.
 
 |File|Description|
 |-----|-----------|
@@ -41,6 +41,10 @@ Those files  declare the following variables:
 |VITE_BACKEND_BASE_URL|The base url of the backend service.|http://localhost:8081 for local default docker execution.|
 |VITE_BACKEND_WEBSOCKET|The address of the backend websocket|ws://localhost:9000 for local default docker execution.|
 |VITE_REST_API_KEY|The api key for the backend rest api.|sosci-local
+
+Keep in mind that secrets like the API_KEY should not be inside the source code. SOSCI's web environments use the GitHub Action Secrets to pass that information securly to the docker containers.
+
+<div style="page-break-after: always;"></div>
 
 ## Local Build
 ### Prerequisites
@@ -89,6 +93,8 @@ The DockerHub user is owned by the development team.
 | sprint-XX-release-candidate | Used for integration deployments. <br />New tag for each sprint (example: sprint-01-release-candidate) <br />Stable. |
 | sprint-XX--release          | Used for production deployments. <br />New tag for each sprint. (example: sprint-01-release) <br />Stable            |
 | latest                      | Not used <br />Latest stable release <br />Stable                                                                    |
+
+<div style="page-break-after: always;"></div>
 
 # Deployment
 ## Local Deployment
