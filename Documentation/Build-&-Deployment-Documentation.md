@@ -1,5 +1,47 @@
-# Build
-All components of the application are build using Docker.
+# Build & Deployment Documentation
+All components of the application are normally build using Docker. There are also configuration files for a execution without Docker for faster development cycles, but we do not recommend to run production environments without Docker.
+
+## Environment Variables
+Here you can find a short description for all environment variables which are set via the docker-compose file.
+
+**Generator:**
+|Variable|Default|Description|
+|--------|-------|-----------|
+|HOST|0.0.0.0:34254|The host of the generator. Should use 0.0.0.0 for accepting all incoming connection requests and specifies the published port|
+|TARGET|backend:34255|The target for the UDP socket. Default uses docker DNS.|
+|PPS|10000.0|The packages per second or sample rate|
+|SIQ_FREQ|1.0|The signal frequency|
+
+**Backend:**
+|Variable|Default|Description|
+|--------|-------|-----------|
+|UDP_PORT|34255|Bind address for the UDP port. Should be equal to mapped port used in generator:TARGET|
+|WS_PORT|9000|Bind port for the websocket. Should be equal to port used in frontend .env (VITE_BACKEND_WEBSOCKET) config|
+|REST_PORT|8080|Bind port for rest api inside the container. Mapped port should be equal to port used in frontend .env (VITE_BACKEND_BASE_URL) config|
+|HOST_ADDRESS|0.0.0.0|Sepcifies the host address. Use 0.0.0.0 to accept all incoming connections.|
+|FRONTEND_ORIGIN|http://localhost:5000|Specifies the frontend origin to allow CORS.|
+|API_KEY|sosci-local|Api key used for authentication at rest api.|
+
+**Frontend:**
+
+The frontend mainly manages the configuration ion .env files. There are 5 configuration files for different scenarios. Keep in mind that secrets like the API_KEY should not be inside the source code. SOSCI's web environments use the GitHub Action Secrets to pass that information securly to the docker containers.
+
+|File|Description|
+|-----|-----------|
+|.env|For local npm execution|
+|.env.localhost|For local docker execution|
+|.env.develop|For develop deployments|
+|.env.integration|For integration deployments|
+|.env.production|For production deployments|
+
+Those files  declare the following variables:
+|Variable|Description|Example|
+|--------|-----------|-------|
+|VITE_BASE_URL|The base url of the frontend|http://localhost:5000 for local default docker execution.|
+|VITE_BACKEND_BASE_URL|The base url of the backend service.|http://localhost:8081 for local default docker execution.|
+|VITE_BACKEND_WEBSOCKET|The address of the backend websocket|ws://localhost:9000 for local default docker execution.|
+|VITE_REST_API_KEY|The api key for the backend rest api.|sosci-local
+
 ## Local Build
 ### Prerequisites
 * Docker installed ([Tutorial](https://docs.docker.com/get-docker/))
@@ -18,8 +60,8 @@ Officially provided images are managed via CICD.
 * Closed pull requests to main branch create a new sprint-XX-release image tag and update the latest tag
 ### CICD Steps
 Related Github Actions workflows:
-| Workflow                       | Description                                                                                                                        |
-|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Workflow|Description|
+|---------|-----------|
 | build-generator-automation.yml | Builds the generator image using docker/build-push-action@v3 <br /> Does not push the image to DockerHub <br />Used for compile & build testing |
 | build-backend-automation.yml   | Builds the backend image using docker/build-push-action@v3 <br />Does not push the image to DockerHub <br />Used for compile & build testing   |
 | build-frontend-automation.yml  | Builds the frontend image using docker/build-push-action@v3 <br />Does not push the image to DockerHub <br />Used for compile & build testing  |
@@ -34,8 +76,8 @@ The DockerHub user is owned by the development team.
  - [Frontend](https://hub.docker.com/repository/docker/sosci/frontend)
 
 #### Image tags
-| Image Tag                   | Description                                                                                              |
-|-----------------------------|----------------------------------------------------------------------------------------------------------|
+| Image Tag |Description|
+|-----------|-----------|
 | nightly                     | Used for develop deployments.  <br />Continuously updated. <br />Not stable.                                         |
 | sprint-XX-release-candidate | Used for integration deployments. <br />New tag for each sprint (example: sprint-01-release-candidate) <br />Stable. |
 | sprint-XX--release          | Used for production deployments. <br />New tag for each sprint. (example: sprint-01-release) <br />Stable            |
@@ -74,8 +116,8 @@ The application is served via Traefik Container reverse proxy which is configure
 
 ### CICD Steps
 Related Github Actions workflows:
-| Workflow                       | Description                                                                                                                        |
-|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Workflow|Description|
+|---------|-----------|
 | push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 <br />Pushes the image to DockerHub   <br /> Triggers the webhook linked to Degen Hosting environment                             |
 | push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub <br /> Triggers the webhook linked to Degen Hosting environment                                  |
 | push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub  <br /> Triggers the webhook linked to Degen Hosting environment                                |
