@@ -13,4 +13,5 @@
 * [Feature Board Ideas](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Feature-board-ideas)
 
 ## Archiv
+* [Release Manager ToDos](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Release-Manager-ToDos)
 * [[DEPRECATED] Design Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/%5BDEPRECATED%5D-Design-Documentation)
