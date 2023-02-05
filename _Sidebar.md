@@ -1,5 +1,12 @@
-Documentation
+# Documentation
+* [User Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/User-Documentation)
 * [Design Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Design-Documentation)
 * [Build & Deploy Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Build-&-Deployment-Documentation)
 * [Development Handbook](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Development-Documentation)
-test
+
+# Protocols
+* [Meetings](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Meetings)
+* [Feature Board Ideas](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/Feature-board-ideas)
+
+## Archiv
+* [[DEPRECATED] Design Documentation](https://github.com/amosproj/amos2022ws03-software-oscilloscope/wiki/%5BDEPRECATED%5D-Design-Documentation)
