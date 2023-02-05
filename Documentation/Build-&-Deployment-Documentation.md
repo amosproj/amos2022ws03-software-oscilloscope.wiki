@@ -68,6 +68,13 @@ Related Github Actions workflows:
 | push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 <br />Pushes the image to DockerHub                                |
 | push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub                                  |
 | push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub                                 |
+|test-frontend-automation.yml|Runs frontend tests|
+|test-backend-automation.yml|Runs backend tests, fails if the backend code coverage is below 70%|
+|test-generator-automation.yml|Runs generator tests|
+|test-generator-codecov.yml|Fails if generator unit test code coverage is below 70%|
+|ci-codeql.yml|Runs CodeQL|
+|ci-sonarqube.yml|Runs a SonarScanner and reports to Sonarqube for SAST.|
+|release-automation.yml|Creates a new release or release-candidates of pull request with release or release-candidate tags based on the PRs title and description.|
 
 ### DockerHub Repositories
 The DockerHub user is owned by the development team.
@@ -121,6 +128,3 @@ Related Github Actions workflows:
 | push-generator-automation.yml  | Builds & pushes the generator image using docker/build-push-action@v3 <br />Pushes the image to DockerHub   <br /> Triggers the webhook linked to Degen Hosting environment                             |
 | push-backend-automation.yml    | Builds & pushes the backend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub <br /> Triggers the webhook linked to Degen Hosting environment                                  |
 | push-frontend-automation.yml   | Builds & pushes the frontend image using docker/build-push-action@v3 <br />Pushes the image to DockerHub  <br /> Triggers the webhook linked to Degen Hosting environment                                |
-
-# CICD Components
-![CICD Architecture](https://user-images.githubusercontent.com/81998094/204770708-0e75bece-76c9-4191-9b9a-308bc633b5a2.png)
