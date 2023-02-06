@@ -30,11 +30,13 @@ This document **does not** cover information about developer guidelines, CICD de
 |UI|Svelte|	3.52.0|	GPLv3|
 |UI|svelte-toggle|3.1.0|MIT License|
 |UI|sveltestrap|5.10.0|MIT License|
-|Frontend class handling|clsx|1.2.1|MIT|
+|UI|WebGL|2.0|Mozilla Foundation (Free License)|
+|UI|sass|1.56.2|MIT License|
 |Testing|Cypress|11.0.1|GPLv2|
 |Interfaces|axios|1.2.1|MIT License|
 |Interfaces|express-openapi|3.2.0|MIT License|
 |Interfaces|ws|8.11.0|MIT License|
+|UI|clsx|1.2.1|MIT License|
 |SAST|Sonarqube|9.2.4 (build 50792)|LGPL v3|
 |Backend Testing|sinon|15.0.1|BSD License|
 |Backend Testing|chai|4.3.7|MIT License|
