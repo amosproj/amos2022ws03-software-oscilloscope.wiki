@@ -30,7 +30,7 @@ This document **does not** cover information about developer guidelines, CICD de
 |UI|Svelte|	3.52.0|	GPLv3|
 |UI|svelte-toggle|3.1.0|MIT License|
 |UI|sveltestrap|5.10.0|MIT License|
-|Visualization/Plotting|webgl-plot|0.7.0|MIT|
+|Frontend class handling|clsx|1.2.1|MIT|
 |Testing|Cypress|11.0.1|GPLv2|
 |Interfaces|axios|1.2.1|MIT License|
 |Interfaces|express-openapi|3.2.0|MIT License|
